@@ -1937,6 +1937,7 @@ eskimi.com, 22950519347, RESELLER
 eskimi.com, eas-2020000005, RESELLER
 exchange.loyal.app, AJxF6R76a9M6CaTvK, RESELLER
 exchange.loyal.app, AJxF6R86a9M6CaTvK, DIRECT
+exchange.loyal.app, AJxF6R88a9M6CaTvK, DIRECT
 eyeconicspot.com, 4531, RESELLER
 eyeconicspot.com, 4844, RESELLER, 2cec374be7db7217
 eyeconicspot.com, 4994, RESELLER
