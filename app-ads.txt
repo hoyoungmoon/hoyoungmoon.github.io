@@ -233,6 +233,7 @@ adagio.io, 1724, RESELLER
 adagio.io, 1758, RESELLER
 adagio.io, 1867, RESELLER
 adagio.io, 1957, RESELLER
+adagio.io, 2335, RESELLER
 adapex.io, s5674, RESELLER
 adbility-media.com, 187, RESELLER
 adbro.me, d4e607f1-06eb-43cb-9d6c-3ff3a7d87dbc, DIRECT
